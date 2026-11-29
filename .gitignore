@@ -1,0 +1,16 @@
+# Build dosyaları
+build/
+cmake-build-*/
+
+# Qt Creator
+.qtcreator/
+*.user
+
+# Veritabanı
+*.db
+*.sqlite
+
+# Geçici dosyalar
+*.o
+*.obj
+*.exe
